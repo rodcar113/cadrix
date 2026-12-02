@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADRIX Gestión Comercial | Gestión que conecta. Procesos que avanzan.</title>
+  <meta name="description" content="En CADRIX integramos gestión comercial, organización operativa y administración de procesos para brindar soluciones que permitan a nuestros clientes enfocarse en sus objetivos de negocio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="CADRIX Gestión Comercial - Inicio">
+        <img src="assets/img/cadrix_bco.png" alt="CADRIX Gestión Comercial" class="logo-light" width="180" height="48">
+        <img src="assets/img/cadrix.png" alt="CADRIX Gestión Comercial" class="logo-dark" width="180" height="48">
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#metodologia" class="nav-link">Metodología</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contacto" class="btn btn-teal btn-sm">
+          <span>Contáctanos</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENÚ MÓVIL -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <img src="assets/img/cadrix_bco.png" alt="CADRIX Gestión Comercial" width="160" height="43">
+      <button class="drawer-close" id="drawerClose" aria-label="Cerrar menú">&times;</button>
+    </div>
+    <nav class="mobile-nav" aria-label="Navegación móvil">
+      <a href="#inicio" class="mobile-link">Inicio</a>
+      <a href="#servicios" class="mobile-link">Servicios</a>
+      <a href="#nosotros" class="mobile-link">Nosotros</a>
+      <a href="#metodologia" class="mobile-link">Metodología</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+      <a href="#contacto" class="btn btn-teal mobile-cta">Contáctanos</a>
+    </nav>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <main>
+    <!-- 1. INICIO (HERO) -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/hero-office.webp" alt="" loading="eager">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-grid-bg"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="eyebrow eyebrow-light">// GESTIÓN COMERCIAL CADRIX</span>
+          <h1 class="hero-title">
+            GESTIÓN QUE CONECTA. PROCESOS QUE AVANZAN<span class="accent-dot">.</span>
+          </h1>
+          <p class="hero-lead">
+            Facilitamos la gestión de operaciones comerciales mediante la coordinación, administración y seguimiento de procesos que contribuyen al funcionamiento y desarrollo de las empresas.
+          </p>
+          <p class="hero-sublead">
+            En CADRIX integramos gestión comercial, organización operativa y administración de procesos para brindar soluciones que permitan a nuestros clientes enfocarse en sus objetivos de negocio.
+          </p>
+          <div class="hero-ctas">
+            <a href="#servicios" class="btn btn-teal">
+              <span>Conoce nuestros servicios</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contacto" class="btn btn-outline-light">Contáctanos</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CINTA MARQUEE DE CAPACIDADES -->
+      <div class="marquee-bar" aria-label="Capacidades principales">
+        <div class="marquee-track">
+          <div class="marquee-content">
+            <span>Gestión comercial y representación</span><span class="dot">&bull;</span>
+            <span>Administración de comisiones e incentivos</span><span class="dot">&bull;</span>
+            <span>Coordinación y gestión de pagos</span><span class="dot">&bull;</span>
+            <span>Gestión administrativa y documental</span><span class="dot">&bull;</span>
+            <span>Consultoría y optimización de procesos</span><span class="dot">&bull;</span>
+            <span>Soluciones tecnológicas y herramientas de gestión</span><span class="dot">&bull;</span>
+          </div>
+          <div class="marquee-content" aria-hidden="true">
+            <span>Gestión comercial y representación</span><span class="dot">&bull;</span>
+            <span>Administración de comisiones e incentivos</span><span class="dot">&bull;</span>
+            <span>Coordinación y gestión de pagos</span><span class="dot">&bull;</span>
+            <span>Gestión administrativa y documental</span><span class="dot">&bull;</span>
+            <span>Consultoría y optimización de procesos</span><span class="dot">&bull;</span>
+            <span>Soluciones tecnológicas y herramientas de gestión</span><span class="dot">&bull;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICIOS -->
+    <section class="section services-section" id="servicios">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">// SERVICIOS</span>
+          <h2 class="section-title">SERVICIOS<span class="accent-dot">.</span></h2>
+          <p class="section-intro">
+            En CADRIX ofrecemos servicios de gestión comercial, administración y coordinación operativa orientados a contribuir al orden, seguimiento y funcionamiento de los procesos empresariales.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Servicio 1 -->
+          <article class="service-card reveal" data-delay="0">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+              </div>
+              <span class="service-num">01</span>
+            </div>
+            <h3 class="service-title">1. Gestión comercial y representación</h3>
+            <p class="service-desc">
+              Apoyamos en la gestión, coordinación e intermediación de operaciones comerciales, así como en el desarrollo y seguimiento de relaciones de negocio.
+            </p>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="service-card reveal" data-delay="80">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 6-6"/><path d="M17 10h4v4"/></svg>
+              </div>
+              <span class="service-num">02</span>
+            </div>
+            <h3 class="service-title">2. Administración de comisiones e incentivos</h3>
+            <p class="service-desc">
+              Contribuimos a la organización y administración de esquemas de comisiones e incentivos derivados de operaciones comerciales, incluyendo control, seguimiento y conciliación de información.
+            </p>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="service-card reveal" data-delay="160">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <span class="service-num">03</span>
+            </div>
+            <h3 class="service-title">3. Coordinación y gestión de pagos</h3>
+            <p class="service-desc">
+              Apoyamos en la coordinación, seguimiento, revisión y organización de procesos relacionados con pagos y obligaciones derivados de operaciones comerciales, de acuerdo con los requerimientos de cada cliente.
+            </p>
+          </article>
+
+          <!-- Servicio 4 -->
+          <article class="service-card reveal" data-delay="240">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+              <span class="service-num">04</span>
+            </div>
+            <h3 class="service-title">4. Gestión administrativa y documental</h3>
+            <p class="service-desc">
+              Contribuimos a la organización de procesos y documentación que respaldan las actividades comerciales y administrativas de las empresas.
+            </p>
+          </article>
+
+          <!-- Servicio 5 -->
+          <article class="service-card reveal" data-delay="320">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              </div>
+              <span class="service-num">05</span>
+            </div>
+            <h3 class="service-title">5. Consultoría y optimización de procesos</h3>
+            <p class="service-desc">
+              Analizamos procesos y necesidades operativas para identificar oportunidades de organización, mejora y optimización de la gestión comercial y administrativa.
+            </p>
+          </article>
+
+          <!-- Servicio 6 -->
+          <article class="service-card reveal" data-delay="400">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <span class="service-num">06</span>
+            </div>
+            <h3 class="service-title">6. Soluciones tecnológicas y herramientas de gestión</h3>
+            <p class="service-desc">
+              Contemplamos el uso, desarrollo, implementación o comercialización de herramientas y soluciones tecnológicas orientadas a facilitar la administración, coordinación, control y seguimiento de procesos empresariales.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NOSOTROS (QUIÉNES SOMOS + MISIÓN + VISIÓN) -->
+    <section class="section about-section" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-photo-wrapper">
+              <img src="assets/img/about-collaboration.webp" alt="Equipo profesional colaborando en procesos comerciales" loading="lazy">
+              <div class="photo-accent-frame" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="about-content reveal" data-delay="120">
+            <span class="eyebrow">// NOSOTROS</span>
+            <h2 class="section-title">QUIÉNES SOMOS<span class="accent-dot">.</span></h2>
+            <p class="about-text">
+              CADRIX Gestión Comercial es una empresa enfocada en la gestión, coordinación y administración de procesos comerciales y operativos. Buscamos contribuir al funcionamiento de las empresas mediante servicios que apoyen la organización, seguimiento y atención de sus operaciones.
+            </p>
+            <p class="about-text">
+              Entendemos que detrás de cada operación comercial existen relaciones, procesos, información y responsabilidades que requieren atención, estructura y seguimiento. Por ello, trabajamos como un aliado para empresas que buscan apoyo en la gestión de sus operaciones y actividades comerciales.
+            </p>
+          </div>
+        </div>
+
+        <!-- MISIÓN Y VISIÓN -->
+        <div class="mv-grid">
+          <article class="mv-card reveal" data-delay="0">
+            <div class="mv-header">
+              <span class="mv-badge">01</span>
+              <h3 class="mv-title">MISIÓN</h3>
+            </div>
+            <p class="mv-text">
+              Contribuir a una gestión comercial y operativa organizada y eficiente, mediante servicios de coordinación, administración y seguimiento de procesos que respondan a las necesidades de nuestros clientes.
+            </p>
+          </article>
+
+          <article class="mv-card reveal" data-delay="120">
+            <div class="mv-header">
+              <span class="mv-badge">02</span>
+              <h3 class="mv-title">VISIÓN</h3>
+            </div>
+            <p class="mv-text">
+              Consolidarnos como un aliado confiable en la gestión comercial y operativa de las empresas, fortaleciendo nuestras relaciones de negocio y capacidades para brindar soluciones que contribuyan al desarrollo de nuestros clientes.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALORES (BANDA OSCURA NAVY CON LOGO CADRIX_BCO) -->
+    <section class="section values-section" id="valores">
+      <div class="values-bg" aria-hidden="true">
+        <img src="assets/img/values-architecture.webp" alt="" loading="lazy">
+        <div class="values-overlay"></div>
+      </div>
+      <div class="container values-container">
+        <div class="values-top reveal">
+          <div class="values-heading">
+            <span class="eyebrow eyebrow-light">// NUESTRA ESENCIA</span>
+            <h2 class="section-title title-light">VALORES<span class="accent-dot">.</span></h2>
+          </div>
+          <div class="values-brand-mark">
+            <img src="assets/img/cadrix_bco.png" alt="CADRIX Gestión Comercial" width="190" height="51" loading="lazy">
+          </div>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card reveal" data-delay="0">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="value-name">Confianza</h3>
+          </div>
+
+          <div class="value-card reveal" data-delay="60">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <h3 class="value-name">Organización</h3>
+          </div>
+
+          <div class="value-card reveal" data-delay="120">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="value-name">Colaboración</h3>
+          </div>
+
+          <div class="value-card reveal" data-delay="180">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="value-name">Eficiencia</h3>
+          </div>
+
+          <div class="value-card reveal" data-delay="240">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="value-name">Compromiso</h3>
+          </div>
+
+          <div class="value-card reveal" data-delay="300">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
+            <h3 class="value-name">Profesionalismo</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. METODOLOGÍA DE TRABAJO -->
+    <section class="section methodology-section" id="metodologia">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">// METODOLOGÍA DE TRABAJO</span>
+          <h2 class="section-title">METODOLOGÍA DE TRABAJO<span class="accent-dot">.</span></h2>
+          <p class="section-intro">
+            En CADRIX buscamos comprender las necesidades de cada cliente para identificar sus procesos y establecer una dinámica de trabajo que facilite la gestión, coordinación y seguimiento de sus operaciones.
+          </p>
+          <p class="methodology-subtitle">
+            Nuestro proceso de trabajo contempla las siguientes etapas:
+          </p>
+        </div>
+
+        <ol class="methodology-steps">
+          <li class="step-item reveal" data-delay="0">
+            <div class="step-marker">01</div>
+            <div class="step-body">
+              <p class="step-text">Comprensión de las necesidades y objetivos del cliente.</p>
+            </div>
+          </li>
+
+          <li class="step-item reveal" data-delay="90">
+            <div class="step-marker">02</div>
+            <div class="step-body">
+              <p class="step-text">Organización de información, actividades y requerimientos.</p>
+            </div>
+          </li>
+
+          <li class="step-item reveal" data-delay="180">
+            <div class="step-marker">03</div>
+            <div class="step-body">
+              <p class="step-text">Coordinación de los procesos y actividades acordados.</p>
+            </div>
+          </li>
+
+          <li class="step-item reveal" data-delay="270">
+            <div class="step-marker">04</div>
+            <div class="step-body">
+              <p class="step-text">Seguimiento y revisión de las operaciones.</p>
+            </div>
+          </li>
+
+          <li class="step-item reveal" data-delay="360">
+            <div class="step-marker">05</div>
+            <div class="step-body">
+              <p class="step-text">Identificación de oportunidades de mejora.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. CONTACTO -->
+    <section class="section contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">// CONTACTO</span>
+          <h2 class="contact-title">
+            ¿BUSCAS APOYO PARA LA GESTIÓN DE TUS PROCESOS COMERCIALES?
+          </h2>
+          <p class="contact-lead">
+            En CADRIX podemos ayudarte a encontrar soluciones para la gestión, coordinación y seguimiento de tus procesos comerciales y administrativos. Contáctanos para conocer más sobre nuestros servicios.
+          </p>
+
+          <h3 class="contact-data-heading">DATOS DE CONTACTO</h3>
+          <div class="contact-pills">
+            <div class="contact-pill">
+              <span class="pill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="pill-text"><strong>Teléfono:</strong> [PENDIENTE]</span>
+            </div>
+
+            <div class="contact-pill">
+              <span class="pill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span class="pill-text"><strong>Correo electrónico:</strong> [PENDIENTE]</span>
+            </div>
+
+            <div class="contact-pill">
+              <span class="pill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <span class="pill-text"><strong>Sitio web:</strong> [PENDIENTE]</span>
+            </div>
+
+            <div class="contact-pill">
+              <span class="pill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="pill-text"><strong>Dirección:</strong> [PENDIENTE]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal" data-delay="120">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre o empresa" required>
+              </div>
+              <div class="form-group">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="nombre@empresa.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+52 (000) 000 0000">
+              </div>
+              <div class="form-group">
+                <label for="servicio">Servicio de interés</label>
+                <select id="servicio" name="servicio">
+                  <option value="">Selecciona una opción</option>
+                  <option value="Gestión comercial y representación">1. Gestión comercial y representación</option>
+                  <option value="Administración de comisiones e incentivos">2. Administración de comisiones e incentivos</option>
+                  <option value="Coordinación y gestión de pagos">3. Coordinación y gestión de pagos</option>
+                  <option value="Gestión administrativa y documental">4. Gestión administrativa y documental</option>
+                  <option value="Consultoría y optimización de procesos">5. Consultoría y optimización de procesos</option>
+                  <option value="Soluciones tecnológicas y herramientas de gestión">6. Soluciones tecnológicas y herramientas de gestión</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tus procesos u objetivos de negocio..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-teal btn-full">
+              <span>Enviar mensaje</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/cadrix_BCO2.png" alt="CADRIX Gestión Comercial" width="160" height="43" loading="lazy">
+      </div>
+
+      <p class="footer-copy">
+        CADRIX &copy; <span id="currentYear">2026</span> // GESTIÓN QUE CONECTA. PROCESOS QUE AVANZAN.
+      </p>
+
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="privacyBtn">AVISO DE PRIVACIDAD</button>
+        <a href="#inicio" class="back-to-top" aria-label="Volver arriba">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL AVISO DE PRIVACIDAD -->
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="privacyTitle">Aviso de Privacidad</h2>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          <strong>CADRIX Gestión Comercial</strong> informa que los datos personales proporcionados a través de este sitio web serán utilizados exclusivamente para atender solicitudes de información y contacto comercial relacionadas con nuestros servicios.
+        </p>
+        <p>
+          Los datos de contacto oficiales y el aviso de privacidad integral se encuentran en proceso de actualización junto con la información corporativa pendiente.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
